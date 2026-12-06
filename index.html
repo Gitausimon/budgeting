@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Ledger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header id="site-header"></header>
+    <section>
+      <p class="kicker">Current balance</p>
+      <p class="balance num" id="balance">KSh 0.00</p>
+    </section>
+
+    <section class="summary" aria-label="Money summary">
+      <div>
+        <span>Money in</span>
+        <strong class="income num" id="income">KSh 0.00</strong>
+      </div>
+      <div>
+        <span>Money out</span>
+        <strong class="expense num" id="expenses">KSh 0.00</strong>
+      </div>
+    </section>
+
+    <section>
+      <h2>Recent entries</h2>
+      <div id="recent"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

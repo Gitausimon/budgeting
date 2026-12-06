@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entry history</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header id="site-header"></header>
+    <h1>Entry history</h1>
+
+    <div class="filters">
+      <label for="filter-category">Category</label>
+      <select id="filter-category">
+        <option value="all">All categories</option>
+      </select>
+
+      <label for="filter-type">Type</label>
+      <select id="filter-type">
+        <option value="all">All entries</option>
+        <option value="income">Money in</option>
+        <option value="expense">Money out</option>
+      </select>
+    </div>
+
+    <div id="history"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
